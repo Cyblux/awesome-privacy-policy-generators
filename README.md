@@ -35,6 +35,7 @@ A curated list of Privacy Policy Generators, GDPR compliance tools, cookie conse
 
 * **[Klaro!](https://github.com/KIProtect/klaro)** - A beautiful, open-source, and privacy-compliant consent manager. It is lightweight, customizable, and easily integrates with any web stack.
 * **[Osano Cookie Consent](https://www.osano.com)** - A popular open-source cookie consent popup creator. Good for basic compliance setups.
+* **[TrustConsent](https://www.trustcomponent.com/en/products/consent)** - Hosted cookie consent manager with configurable banners, script controls and consent records stored in the EU.
 * **[Cookiebot](https://www.cookiebot.com)** - Automated cookie scanning and consent management, though the free tier drops off quickly based on your page count.
 
 ---
